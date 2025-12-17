@@ -1,0 +1,19 @@
+//////////////////////////////////////////////////////////////////////
+//
+//  THIS CODE AND INFORMATION IS PROVIDED "AS IS" WITHOUT WARRANTY OF
+//  ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED
+//  TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND/OR FITNESS FOR A
+//  PARTICULAR PURPOSE.
+//
+//  Copyright (C) 2003  Microsoft Corporation.  All rights reserved.
+//
+//  TextService.rc
+//
+//          Resources.
+//
+//////////////////////////////////////////////////////////////////////
+
+#include "Resource.h"
+IDI_TEXTSERVICE ICON "TextService.ico"
+IDI_STATUS_CHINESE ICON "Chinese.ico"     // 需要准备这个图标
+IDI_STATUS_ENGLISH ICON "English.ico"     // 需要准备这个图标
